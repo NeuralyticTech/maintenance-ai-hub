@@ -12,7 +12,7 @@ export default function Sidebar({ sections, active, onSelect, onMapOpen }) {
             </svg>
           </div>
           <div>
-            <div className="text-white font-semibold text-sm leading-tight">Shark Group</div>
+            <div className="text-white font-semibold text-sm leading-tight">Your Company</div>
             <div className="text-[#E8500A] text-xs font-medium">AI Agent Rollout</div>
           </div>
         </div>

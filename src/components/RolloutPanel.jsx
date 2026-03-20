@@ -62,7 +62,7 @@ export default function RolloutPanel({ onClose }) {
         {/* Metric cards */}
         <div className="grid grid-cols-3 gap-2">
           {[
-            { v: '65',     l: 'Staff', s: 'getting agents' },
+            { v: 'Team',   l: 'Staff', s: 'getting agents' },
             { v: '~800h',  l: 'Freed', s: 'per month' },
             { v: '2k+',    l: 'Orders', s: 'per month' },
           ].map((m, i) => (
@@ -81,8 +81,8 @@ export default function RolloutPanel({ onClose }) {
             <span className="text-white/70 text-xs font-semibold">The Business Case</span>
           </div>
           <p className="text-white/50 text-xs leading-relaxed">
-            45 min/day saved × 65 staff = <span className="text-white font-medium">~800 hrs/month</span>.
-            At $35/hr that's <span className="text-[#2589D4] font-bold">$28,000/month</span> redirected
+            45 min/day saved × your team = <span className="text-white font-medium">800+ hrs/month</span>.
+            At $35–45/hr that's <span className="text-[#2589D4] font-bold">$28k–36k/month</span> redirected
             to customer service and growth. That's not a productivity stat — that's a competitive advantage.
           </p>
         </div>

@@ -12,9 +12,9 @@ export default function Header() {
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-2 px-3 py-1.5 rounded-md bg-[#1A1F2E] border border-white/5">
           <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-white/50 text-xs">Shark Group</span>
+          <span className="text-white/50 text-xs">Your Company</span>
           <span className="text-white/20 text-xs">·</span>
-          <span className="text-white/50 text-xs">Palm Beach, QLD</span>
+          <span className="text-white/50 text-xs">QLD, Australia</span>
         </div>
 
         <a

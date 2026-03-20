@@ -9,7 +9,7 @@ const PHASES = [
     color: 'from-orange-500/20 to-orange-500/5',
     border: 'border-orange-500/30',
     items: [
-      'Role & task audit across all 65 staff',
+      'Role & task audit across your team',
       'Map repetitive tasks per role cluster',
       'Review existing tools & integrations',
       'Set adoption KPIs and baseline metrics',
@@ -35,7 +35,7 @@ const PHASES = [
     color: 'from-blue-500/20 to-blue-500/5',
     border: 'border-blue-500/30',
     items: [
-      'Individual onboarding sessions (all 65 staff)',
+      'Individual onboarding sessions (your team)',
       'Custom agent tweaks per person',
       'Feedback loops and quick wins documented',
       'Staff capability scores tracked',
@@ -101,7 +101,7 @@ export default function RolloutPlan() {
           <div className="flex-1 h-px bg-white/5" />
         </div>
         <h1 className="text-3xl font-bold text-white mb-2 tracking-tight">Rollout Plan</h1>
-        <p className="text-white/40 text-sm">90-day deployment strategy for Shark Group</p>
+        <p className="text-white/40 text-sm">90-day deployment strategy for your maintenance company</p>
       </div>
 
       {/* Executive summary card */}
@@ -125,9 +125,9 @@ export default function RolloutPlan() {
       {/* Metric Cards */}
       <div className="grid grid-cols-3 gap-4">
         {[
-          { value: '65', label: 'Staff getting agents', sub: 'every role, every cluster' },
-          { value: '~800 hrs', label: 'Freed per month', sub: 'redirected to growth work' },
-          { value: '2,000+', label: 'Work orders per month', sub: 'across Gold Coast & Brisbane' },
+          { value: 'Your team', label: 'Staff getting agents', sub: 'every role, every cluster' },
+          { value: '800+ hrs', label: 'Freed per month', sub: 'redirected to growth work' },
+          { value: '2,000+', label: 'Work orders/month', sub: 'across your service area' },
         ].map((m, i) => (
           <div key={i} className="rounded-xl bg-[#1A1F2E] border border-[#E8500A]/20 p-5 hover:border-[#E8500A]/40 transition-colors">
             <div className="text-4xl font-black text-[#E8500A] tracking-tight mb-1">{m.value}</div>
@@ -146,9 +146,9 @@ export default function RolloutPlan() {
           The Business Case
         </h2>
         <p className="text-white/60 text-sm leading-relaxed">
-          If each of your 65 staff saves 45 minutes/day through AI-assisted work, that's roughly{' '}
-          <span className="text-white font-medium">800 hours freed per month</span>. At $35/hr, that's{' '}
-          <span className="text-[#E8500A] font-semibold">$28,000/month</span> in capacity redirected toward
+          If each member of your team saves 45 minutes/day through AI-assisted work, that's roughly{' '}
+          <span className="text-white font-medium">800+ hours freed per month</span>. At $35–45/hr, that's{' '}
+          <span className="text-[#E8500A] font-semibold">$28k–36k/month</span> in capacity redirected toward
           customer service and growth. That's not a productivity stat — that's a competitive advantage.
           For a company already built around responsiveness to property managers, this is the multiplier
           that takes you from great to untouchable.

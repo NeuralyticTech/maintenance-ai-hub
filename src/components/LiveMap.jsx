@@ -6,18 +6,18 @@ import L from 'leaflet'
 
 // Gold Coast job locations (real suburb coordinates)
 const INITIAL_JOBS = [
-  { id: 1, lat: -28.0167, lng: 153.4000, suburb: 'Surfers Paradise', type: 'Emergency', status: 'dispatched', trade: 'Plumbing', issue: 'Burst pipe — flooding kitchen', tradie: 'Mike R.', eta: '12 min', pm: 'Ray White Surfers' },
-  { id: 2, lat: -28.0850, lng: 153.4300, suburb: 'Mermaid Beach', type: 'Routine', status: 'on-site', trade: 'Electrical', issue: 'RCD tripping intermittently', tradie: 'Josh K.', eta: 'On site', pm: 'LJ Hooker Mermaid' },
-  { id: 3, lat: -27.9833, lng: 153.3833, suburb: 'Southport', type: 'Routine', status: 'dispatched', trade: 'Plumbing', issue: 'Hot water system replacement', tradie: 'Sam T.', eta: '25 min', pm: 'McGrath Southport' },
-  { id: 4, lat: -28.1189, lng: 153.4704, suburb: 'Palm Beach', type: 'Routine', status: 'complete', trade: 'Plumbing', issue: 'Leaking tap — bathroom', tradie: 'Chris D.', eta: 'Done', pm: 'Harcourts Palm Beach' },
+  { id: 1, lat: -28.0167, lng: 153.4000, suburb: 'Surfers Paradise', type: 'Emergency', status: 'dispatched', trade: 'Plumbing', issue: 'Burst pipe — flooding kitchen', tradie: 'Jake M.', eta: '12 min', pm: 'Ray White Surfers' },
+  { id: 2, lat: -28.0850, lng: 153.4300, suburb: 'Mermaid Beach', type: 'Routine', status: 'on-site', trade: 'Electrical', issue: 'RCD tripping intermittently', tradie: 'Sam T.', eta: 'On site', pm: 'LJ Hooker Mermaid' },
+  { id: 3, lat: -27.9833, lng: 153.3833, suburb: 'Southport', type: 'Routine', status: 'dispatched', trade: 'Plumbing', issue: 'Hot water system replacement', tradie: 'Chris D.', eta: '25 min', pm: 'McGrath Southport' },
+  { id: 4, lat: -28.1189, lng: 153.4704, suburb: 'Palm Beach', type: 'Routine', status: 'complete', trade: 'Plumbing', issue: 'Leaking tap — bathroom', tradie: 'Ben A.', eta: 'Done', pm: 'Harcourts Palm Beach' },
   { id: 5, lat: -28.1500, lng: 153.4700, suburb: 'Currumbin', type: 'Routine', status: 'pending', trade: 'Electrical', issue: 'Smoke alarm replacement', tradie: 'Unassigned', eta: 'TBC', pm: 'RE/MAX Currumbin' },
-  { id: 6, lat: -27.9333, lng: 153.3667, suburb: 'Runaway Bay', type: 'Routine', status: 'on-site', trade: 'Plumbing', issue: 'Blocked drain — unit 4B', tradie: 'Tom B.', eta: 'On site', pm: 'Century 21 Gold Coast' },
-  { id: 7, lat: -28.0500, lng: 153.4500, suburb: 'Broadbeach', type: 'Emergency', status: 'dispatched', trade: 'Plumbing', issue: 'Gas leak detected — evacuated', tradie: 'Dave M.', eta: '8 min', pm: 'First National' },
-  { id: 8, lat: -28.0700, lng: 153.3800, suburb: 'Carrara', type: 'Routine', status: 'complete', trade: 'Electrical', issue: 'Power board install', tradie: 'Alex P.', eta: 'Done', pm: 'Barry Plant GC' },
-  { id: 9, lat: -27.9000, lng: 153.3500, suburb: 'Coomera', type: 'Routine', status: 'pending', trade: 'Plumbing', issue: 'Annual inspection — 3 units', tradie: 'Unassigned', eta: 'TBC', pm: 'Raine & Horne' },
-  { id: 10, lat: -28.1000, lng: 153.4100, suburb: 'Robina', type: 'Routine', status: 'on-site', trade: 'Electrical', issue: 'Switchboard upgrade', tradie: 'Liam F.', eta: 'On site', pm: 'Professionals GC' },
-  { id: 11, lat: -28.0300, lng: 153.4200, suburb: 'Nobby Beach', type: 'Routine', status: 'dispatched', trade: 'Plumbing', issue: 'Toilet cistern — constant running', tradie: 'Nick W.', eta: '18 min', pm: 'Harcourts GC' },
-  { id: 12, lat: -27.9500, lng: 153.3900, suburb: 'Helensvale', type: 'Routine', status: 'complete', trade: 'Plumbing', issue: 'Shower regrouting + seal', tradie: 'Ben A.', eta: 'Done', pm: 'PRD Nationwide' },
+  { id: 6, lat: -27.9333, lng: 153.3667, suburb: 'Runaway Bay', type: 'Routine', status: 'on-site', trade: 'Plumbing', issue: 'Blocked drain — unit 4B', tradie: 'Tom R.', eta: 'On site', pm: 'Century 21 Gold Coast' },
+  { id: 7, lat: -28.0500, lng: 153.4500, suburb: 'Broadbeach', type: 'Emergency', status: 'dispatched', trade: 'Plumbing', issue: 'Gas leak detected — evacuated', tradie: 'Dave K.', eta: '8 min', pm: 'First National' },
+  { id: 8, lat: -28.0700, lng: 153.3800, suburb: 'Carrara', type: 'Routine', status: 'complete', trade: 'Electrical', issue: 'Power board install', tradie: 'Alex P.', eta: 'Done', pm: 'Raine & Horne' },
+  { id: 9, lat: -27.9000, lng: 153.3500, suburb: 'Coomera', type: 'Routine', status: 'pending', trade: 'Plumbing', issue: 'Annual inspection — 3 units', tradie: 'Unassigned', eta: 'TBC', pm: 'Century 21 Gold Coast' },
+  { id: 10, lat: -28.1000, lng: 153.4100, suburb: 'Robina', type: 'Routine', status: 'on-site', trade: 'Electrical', issue: 'Switchboard upgrade', tradie: 'Liam F.', eta: 'On site', pm: 'McGrath Robina' },
+  { id: 11, lat: -28.0300, lng: 153.4200, suburb: 'Nobby Beach', type: 'Routine', status: 'dispatched', trade: 'Plumbing', issue: 'Toilet cistern — constant running', tradie: 'Jake M.', eta: '18 min', pm: 'Harcourts Nobby Beach' },
+  { id: 12, lat: -27.9500, lng: 153.3900, suburb: 'Helensvale', type: 'Routine', status: 'complete', trade: 'Plumbing', issue: 'Shower regrouting + seal', tradie: 'Ben A.', eta: 'Done', pm: 'Ray White Helensvale' },
 ]
 
 const STATUS_CONFIG = {
@@ -29,12 +29,12 @@ const STATUS_CONFIG = {
 }
 
 const TRADIES = [
-  { name: 'Mike R.', trade: 'Plumber', status: 'on-job', jobs: 3 },
-  { name: 'Josh K.', trade: 'Electrician', status: 'on-job', jobs: 2 },
-  { name: 'Sam T.', trade: 'Plumber', status: 'en-route', jobs: 2 },
-  { name: 'Chris D.', trade: 'Plumber', status: 'available', jobs: 1 },
-  { name: 'Tom B.', trade: 'Plumber', status: 'on-job', jobs: 2 },
-  { name: 'Dave M.', trade: 'Plumber', status: 'en-route', jobs: 1 },
+  { name: 'Jake M.', trade: 'Plumber', status: 'on-job', jobs: 3 },
+  { name: 'Sam T.', trade: 'Electrician', status: 'on-job', jobs: 2 },
+  { name: 'Chris D.', trade: 'Plumber', status: 'en-route', jobs: 2 },
+  { name: 'Ben A.', trade: 'Plumber', status: 'available', jobs: 1 },
+  { name: 'Tom R.', trade: 'Plumber', status: 'on-job', jobs: 2 },
+  { name: 'Dave K.', trade: 'Plumber', status: 'en-route', jobs: 1 },
   { name: 'Alex P.', trade: 'Electrician', status: 'available', jobs: 1 },
   { name: 'Liam F.', trade: 'Electrician', status: 'on-job', jobs: 2 },
 ]
@@ -127,7 +127,7 @@ export default function LiveMap({ onClose }) {
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-[#E8500A] animate-pulse" />
-              <span className="text-white font-semibold text-sm">Live Ops — Gold Coast</span>
+              <span className="text-white font-semibold text-sm">Live Ops — Field Demo</span>
             </div>
             <span className="text-white/20 text-xs">·</span>
             <span className="text-white/40 text-xs">{jobs.length} active work orders</span>

@@ -5,20 +5,20 @@ import 'leaflet/dist/leaflet.css'
 import L from 'leaflet'
 
 const JOBS = [
-  { id: 1,  lat: -28.0023, lng: 153.4145, suburb: 'Surfers Paradise',  type: 'emergency', status: 'dispatched', trade: 'Plumbing',    issue: 'Burst pipe — flooding kitchen',      tradie: 'Mike R.',  eta: '9 min',   pm: 'Ray White Surfers' },
-  { id: 2,  lat: -28.0712, lng: 153.4388, suburb: 'Mermaid Beach',     type: 'routine',   status: 'on-site',   trade: 'Electrical',   issue: 'RCD tripping intermittently',        tradie: 'Josh K.',  eta: 'On site', pm: 'LJ Hooker Mermaid' },
-  { id: 3,  lat: -27.9700, lng: 153.3900, suburb: 'Southport',         type: 'routine',   status: 'dispatched',trade: 'Plumbing',    issue: 'Hot water system replacement',       tradie: 'Sam T.',   eta: '22 min',  pm: 'McGrath Southport' },
-  { id: 4,  lat: -28.1189, lng: 153.4704, suburb: 'Palm Beach',        type: 'routine',   status: 'complete',  trade: 'Plumbing',    issue: 'Leaking tap — bathroom',             tradie: 'Chris D.', eta: 'Done',    pm: 'Harcourts Palm Beach' },
+  { id: 1,  lat: -28.0023, lng: 153.4145, suburb: 'Surfers Paradise',  type: 'emergency', status: 'dispatched', trade: 'Plumbing',    issue: 'Burst pipe — flooding kitchen',      tradie: 'Jake M.',  eta: '9 min',   pm: 'Ray White Surfers' },
+  { id: 2,  lat: -28.0712, lng: 153.4388, suburb: 'Mermaid Beach',     type: 'routine',   status: 'on-site',   trade: 'Electrical',   issue: 'RCD tripping intermittently',        tradie: 'Sam T.',   eta: 'On site', pm: 'LJ Hooker Mermaid' },
+  { id: 3,  lat: -27.9700, lng: 153.3900, suburb: 'Southport',         type: 'routine',   status: 'dispatched',trade: 'Plumbing',    issue: 'Hot water system replacement',       tradie: 'Chris D.', eta: '22 min',  pm: 'McGrath Southport' },
+  { id: 4,  lat: -28.1189, lng: 153.4704, suburb: 'Palm Beach',        type: 'routine',   status: 'complete',  trade: 'Plumbing',    issue: 'Leaking tap — bathroom',             tradie: 'Ben A.',   eta: 'Done',    pm: 'Harcourts Palm Beach' },
   { id: 5,  lat: -28.1480, lng: 153.4680, suburb: 'Currumbin',         type: 'routine',   status: 'pending',   trade: 'Electrical',   issue: 'Smoke alarm replacement × 3',       tradie: '—',        eta: 'TBC',     pm: 'RE/MAX Currumbin' },
-  { id: 6,  lat: -27.9280, lng: 153.3650, suburb: 'Runaway Bay',       type: 'routine',   status: 'on-site',   trade: 'Plumbing',    issue: 'Blocked drain — unit 4B',            tradie: 'Tom B.',   eta: 'On site', pm: 'Century 21 GC' },
-  { id: 7,  lat: -28.0520, lng: 153.4420, suburb: 'Broadbeach',        type: 'emergency', status: 'dispatched',trade: 'Plumbing',    issue: 'Gas leak — property evacuated',      tradie: 'Dave M.',  eta: '6 min',   pm: 'First National' },
-  { id: 8,  lat: -28.0630, lng: 153.3820, suburb: 'Carrara',           type: 'routine',   status: 'complete',  trade: 'Electrical',   issue: 'Power board install',               tradie: 'Alex P.',  eta: 'Done',    pm: 'Barry Plant GC' },
-  { id: 9,  lat: -27.8950, lng: 153.3480, suburb: 'Coomera',           type: 'routine',   status: 'pending',   trade: 'Plumbing',    issue: 'Annual inspection — 3 units',        tradie: '—',        eta: 'TBC',     pm: 'Raine & Horne' },
-  { id: 10, lat: -28.0950, lng: 153.4060, suburb: 'Robina',            type: 'routine',   status: 'on-site',   trade: 'Electrical',   issue: 'Switchboard upgrade',               tradie: 'Liam F.',  eta: 'On site', pm: 'Professionals GC' },
-  { id: 11, lat: -28.0320, lng: 153.4280, suburb: 'Nobby Beach',       type: 'routine',   status: 'dispatched',trade: 'Plumbing',    issue: 'Toilet cistern — constant running',  tradie: 'Nick W.',  eta: '15 min',  pm: 'Harcourts GC' },
-  { id: 12, lat: -27.9480, lng: 153.3880, suburb: 'Helensvale',        type: 'routine',   status: 'complete',  trade: 'Plumbing',    issue: 'Shower regrouting + seal',           tradie: 'Ben A.',   eta: 'Done',    pm: 'PRD Nationwide' },
-  { id: 13, lat: -28.0850, lng: 153.4550, suburb: 'Miami',             type: 'routine',   status: 'dispatched',trade: 'Electrical',   issue: 'Exhaust fan install × 2',           tradie: 'Jake S.',  eta: '19 min',  pm: 'Ray White Burleigh' },
-  { id: 14, lat: -28.1040, lng: 153.4600, suburb: 'Burleigh Heads',    type: 'routine',   status: 'on-site',   trade: 'Plumbing',    issue: 'Hot water — pressure too low',       tradie: 'Scott M.', eta: 'On site', pm: 'LJ Hooker Burleigh' },
+  { id: 6,  lat: -27.9280, lng: 153.3650, suburb: 'Runaway Bay',       type: 'routine',   status: 'on-site',   trade: 'Plumbing',    issue: 'Blocked drain — unit 4B',            tradie: 'Tom R.',   eta: 'On site', pm: 'Century 21 GC' },
+  { id: 7,  lat: -28.0520, lng: 153.4420, suburb: 'Broadbeach',        type: 'emergency', status: 'dispatched',trade: 'Plumbing',    issue: 'Gas leak — property evacuated',      tradie: 'Dave K.',  eta: '6 min',   pm: 'First National' },
+  { id: 8,  lat: -28.0630, lng: 153.3820, suburb: 'Carrara',           type: 'routine',   status: 'complete',  trade: 'Electrical',   issue: 'Power board install',               tradie: 'Alex P.',  eta: 'Done',    pm: 'Raine & Horne' },
+  { id: 9,  lat: -27.8950, lng: 153.3480, suburb: 'Coomera',           type: 'routine',   status: 'pending',   trade: 'Plumbing',    issue: 'Annual inspection — 3 units',        tradie: '—',        eta: 'TBC',     pm: 'Century 21 GC' },
+  { id: 10, lat: -28.0950, lng: 153.4060, suburb: 'Robina',            type: 'routine',   status: 'on-site',   trade: 'Electrical',   issue: 'Switchboard upgrade',               tradie: 'Liam F.',  eta: 'On site', pm: 'McGrath Robina' },
+  { id: 11, lat: -28.0320, lng: 153.4280, suburb: 'Nobby Beach',       type: 'routine',   status: 'dispatched',trade: 'Plumbing',    issue: 'Toilet cistern — constant running',  tradie: 'Jake M.',  eta: '15 min',  pm: 'Harcourts GC' },
+  { id: 12, lat: -27.9480, lng: 153.3880, suburb: 'Helensvale',        type: 'routine',   status: 'complete',  trade: 'Plumbing',    issue: 'Shower regrouting + seal',           tradie: 'Ben A.',   eta: 'Done',    pm: 'Ray White Helensvale' },
+  { id: 13, lat: -28.0850, lng: 153.4550, suburb: 'Miami',             type: 'routine',   status: 'dispatched',trade: 'Electrical',   issue: 'Exhaust fan install × 2',           tradie: 'Sam T.',   eta: '19 min',  pm: 'Ray White Burleigh' },
+  { id: 14, lat: -28.1040, lng: 153.4600, suburb: 'Burleigh Heads',    type: 'routine',   status: 'on-site',   trade: 'Plumbing',    issue: 'Hot water — pressure too low',       tradie: 'Chris D.', eta: 'On site', pm: 'LJ Hooker Burleigh' },
 ]
 
 const STATUS = {

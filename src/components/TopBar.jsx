@@ -1,17 +1,11 @@
 import { Phone, FileText } from 'lucide-react'
 
-// Shark logo SVG — simplified shark-in-droplet matching their branding
-function SharkLogo() {
+// Generic wrench icon in a circle
+function WrenchLogo() {
   return (
-    <svg width="30" height="36" viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* Water drop */}
-      <path d="M30 2 C30 2 4 32 4 50 C4 63 16 70 30 70 C44 70 56 63 56 50 C56 32 30 2 30 2Z" fill="#1B6CB2"/>
-      {/* Shark fin */}
-      <path d="M20 48 L26 28 L32 48Z" fill="white" opacity="0.95"/>
-      {/* Shark body */}
-      <path d="M22 50 C28 44 40 46 43 52 C38 56 26 56 22 50Z" fill="white" opacity="0.95"/>
-      {/* Shark eye */}
-      <circle cx="36" cy="44" r="1.5" fill="#1B6CB2"/>
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="16" cy="16" r="15" fill="none" stroke="#E8500A" strokeWidth="1.5"/>
+      <path d="M20.5 8.5a4 4 0 0 0-4.9 4.9l-7 7a1.5 1.5 0 0 0 2.1 2.1l7-7a4 4 0 0 0 4.9-4.9l-2.5 2.5-2-2 2.4-2.6z" fill="#E8500A"/>
     </svg>
   )
 }
@@ -23,11 +17,11 @@ export default function TopBar({ rolloutOpen, onToggleRollout }) {
 
       {/* Left — Logo + brand */}
       <div className="flex items-center gap-3">
-        <SharkLogo />
+        <WrenchLogo />
         <div>
           <div className="flex items-center gap-2">
-            <span className="text-white font-black text-base tracking-tight leading-none" style={{ fontStyle: 'italic' }}>SHARK</span>
-            <span className="text-[#1B6CB2] font-bold text-[11px] tracking-widest uppercase leading-none mt-0.5">PLUMBING</span>
+            <span className="text-white font-black text-base tracking-tight leading-none" style={{ fontStyle: 'italic' }}>YOUR COMPANY</span>
+            <span className="text-[#1B6CB2] font-bold text-[11px] tracking-widest uppercase leading-none mt-0.5">MAINTENANCE CO.</span>
           </div>
           <div className="text-white/30 text-[9px] tracking-widest uppercase mt-0.5">AI Agent Rollout Proposal</div>
         </div>
@@ -38,7 +32,7 @@ export default function TopBar({ rolloutOpen, onToggleRollout }) {
         <div className="flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/8 text-xs text-white/40"
           style={{ background: 'rgba(27,108,178,0.08)' }}>
           <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span>Live — Gold Coast ops</span>
+          <span>Live — Field Ops Demo</span>
         </div>
       </div>
 
